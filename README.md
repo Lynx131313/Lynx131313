@@ -39,9 +39,8 @@ Looking for Sweden
 
 </div>
 
-![Uploading image.png…]()
+<img width="220" height="295" alt="image" src="https://github.com/user-attachments/assets/1c5f88a6-5e66-484f-8062-277f1939b85d" />
 
-<!--
 **Lynx131313/Lynx131313** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
