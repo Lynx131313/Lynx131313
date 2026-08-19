@@ -2,8 +2,7 @@
 
 Looking for Sweden
 
-![Uploading image.png…]()
-
+<img width="181" height="125" alt="image" src="https://github.com/user-attachments/assets/37ffa790-fd17-4e5c-ba20-bd041d34dcb0" />
 
 "╭─────────────── ⋆⋅☆⋅⋆ ───────────────╮"
 
